@@ -1,9 +1,12 @@
+<div align="center">
+
+<p alifn="center">
 <a href="https://www.glitter-graphics.com">
 <img src="https://dl10.glitter-graphics.net/pub/471/471490zpt5shyxhi.gif" width=150 height=20 border=0></a><br><a href="https://www.glitter-graphics.com" target=_blank>
-</a>
-<a href="https://www.glitter-graphics.com">
+</a><a href="https://www.glitter-graphics.com">
   <img src="https://dl2.glitter-graphics.net/pub/1251/1251692ahv3p70q1m.gif" width=150 height=20 border=0></a><br><a href="https://www.glitter-graphics.com" target=_blank>
   </a>
+</p>
 ︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵
 
 <br>
